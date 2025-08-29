@@ -83,6 +83,16 @@ body {
   padding: 2rem;
   box-shadow: 2rem 3rem 2rem rgba(0, 0, 0, 0.15);
   border-radius: 0.5rem;
+  position: relative;
+  z-index: -2;
+}
+
+.article__bg-image {
+  position: absolute;
+  top: 0;
+  right: 4rem;
+  z-index: -1;
+  visibility: hidden;
 }
 
 .article__profile {
@@ -188,6 +198,10 @@ body {
       "second third"
       "fourth fourth"
       "five five";
+  }
+
+  .article__bg-image {
+    visibility: visible;
   }
 }
 
